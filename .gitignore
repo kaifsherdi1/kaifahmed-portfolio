@@ -1,0 +1,7 @@
+node_modules
+dist
+# per-role counts from the ATS: never publish
+data/
+# original photo; the site uses the cut-out in assets/ and public/
+Natural Portrait*.png
+*.log

@@ -1,0 +1,84 @@
+{
+ "applications": 16596,
+ "progressed": 4498,
+ "listed": 183,
+ "roles": 330,
+ "clients": 20,
+ "countries": {
+  "India": {
+   "total": 186,
+   "more": false,
+   "listed": 100,
+   "applications": 16541,
+   "progressed": 4479,
+   "clients": {
+    "Accenture": 12,
+    "TCS": 85,
+    "Digitide Solutions": 1,
+    "Firstsource": 1,
+    "Teleperformance": 1
+   }
+  },
+  "Philippines": {
+   "total": 131,
+   "more": true,
+   "listed": 70,
+   "applications": 40,
+   "progressed": 14,
+   "clients": {
+    "Wipro": 12,
+    "Tech Mahindra": 8,
+    "WNS Global Services": 2,
+    "Teleperformance": 15,
+    "EXL Service": 1,
+    "Concentrix": 4,
+    "Cognizant": 1,
+    "Transcom": 1,
+    "ResultsCX": 1,
+    "TCS": 5,
+    "Sagility Healthcare": 1,
+    "CGI": 5,
+    "Shearwater Health": 1,
+    "Accenture": 13
+   }
+  },
+  "Malaysia": {
+   "total": 13,
+   "more": false,
+   "listed": 13,
+   "applications": 15,
+   "progressed": 5,
+   "clients": {
+    "Simplify QA": 4,
+    "Gratitude HR Tech": 2,
+    "Legrand Group": 3,
+    "Roche": 1,
+    "Tech Mahindra": 2,
+    "Startek": 1
+   }
+  }
+ },
+ "highlights": [
+  {
+   "title": "Finance OTC",
+   "client": "TCS",
+   "city": "",
+   "applications": 462,
+   "progressed": 329
+  },
+  {
+   "title": "PTP Team Member",
+   "client": "TCS",
+   "city": "Kolkata",
+   "applications": 1221,
+   "progressed": 265
+  },
+  {
+   "title": "HRO Service Delivery",
+   "client": "TCS",
+   "city": "",
+   "applications": 332,
+   "progressed": 223
+  }
+ ]
+}
